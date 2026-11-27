@@ -14,8 +14,30 @@
 | Папка | Что внутри |
 |---|---|
 | `lectures/` | презентации лекций в формате `.pptx` |
-| `practise/` | блокноты практических занятий |
+| `practice/` | блокноты практических занятий |
 | `tasks/` | домашние задания |
+
+## Занятие 8. Интерпретируемость и публикация модели
+
+- [Лекция 8](lectures/lecture08.pptx) — способы публикации, SHAP с кодом и запуск формы Gradio.
+- [Открыть практику 8 в Google Colab](https://colab.research.google.com/github/rustam-azimov/ml-course-spbu/blob/main/practice/practice08_publish_model.ipynb) · [блокнот в репозитории](practice/practice08_publish_model.ipynb).
+- [Инструкция студентам со скриншотами](practice/practice08_publishing_guide.md).
+- [Инструкция в HTML](practice/practice08_publishing_guide.html) — скачайте файл и откройте в браузере; все изображения встроены.
+
+Работаем в своей копии Colab, GPU и платная подписка не нужны. Ссылка Gradio временная: модель работает, пока запущены сервер и среда Colab.
+
+## Занятие 9. От линейной модели к нейросети
+
+- [Лекция 9 в PPTX](lectures/lecture09.pptx) — перцептрон, устройство сети, обучение и PyTorch. 54 слайда с примерами и иллюстрациями.
+- [Открыть практику 9 в Google Colab](https://colab.research.google.com/github/rustam-azimov/ml-course-spbu/blob/main/practice/practice09_pytorch.ipynb) · [блокнот в репозитории](practice/practice09_pytorch.ipynb).
+
+Практика 9: тензоры, autograd, MLP вручную и через `nn.Module`, цикл обучения и сравнение с линейной моделью на FashionMNIST. Шесть заданий с самопроверками на 90 минут; CPU в бесплатном Colab достаточно.
+
+## Занятие 10. Как реально обучать сети?
+
+- [Лекция 10 в PPTX](lectures/lecture10.pptx) — скорость обучения, Momentum, AdamW, нормализация и диагностика обучения. 36 слайдов с графиками и самопроверкой.
+- [Открыть практику 10 в Google Colab](https://colab.research.google.com/github/rustam-azimov/ml-course-spbu/blob/main/practice/practice10_mlp_training.ipynb) · [блокнот с графиками](practice/practice10_mlp_training.ipynb).
+- [ДЗ 5. Глубина и ширина нейросети](tasks/hw5_neural_network.md).
 
 ## Правила курса
 
@@ -24,8 +46,7 @@
 
 ### Домашние задания
 
-Часть 1 — **четыре домашних работы**, дедлайн раз в две недели. Домашние
-задания части 2 появятся позже, ближе к соответствующим лекциям.
+Часть 1 — **четыре домашних работы**, дедлайн раз в две недели. Первая работа части 2 — ДЗ 5 после занятия 10.
 
 Правила одинаковы для всех работ:
 
