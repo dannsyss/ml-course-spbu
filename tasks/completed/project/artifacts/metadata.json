@@ -1,0 +1,73 @@
+{
+  "version": "1.0.0",
+  "author": "Сысолятин Данила Николаевич, группа 26.М71-мм",
+  "model_name": "hist_gradient_boosting",
+  "threshold": 0.15006391457858978,
+  "error_costs": {
+    "false_negative": 5.0,
+    "false_positive": 1.0
+  },
+  "target": "readmitted < 30 days",
+  "positive_label": "<30",
+  "random_state": 42,
+  "dataset": "UCI Diabetes 130-US hospitals (id=296)",
+  "source": "ucimlrepo",
+  "n_rows": 99343,
+  "n_train": 79541,
+  "n_test": 19802,
+  "n_features": 54,
+  "positive_rate": 0.11388824577474005,
+  "removed_expired_rows": 2423,
+  "cv": {
+    "scheme": "GroupKFold",
+    "n_splits": 5,
+    "group": "patient_nbr",
+    "note": "группировка по пациенту: 29.7% госпитализаций повторные"
+  },
+  "cv_results": [
+    {
+      "Модель": "Гистограммный бустинг",
+      "PR-AUC": 0.2322,
+      "PR-AUC std": 0.013,
+      "ROC-AUC": 0.6723,
+      "F1": 0.0149
+    },
+    {
+      "Модель": "Случайный лес",
+      "PR-AUC": 0.2144,
+      "PR-AUC std": 0.0136,
+      "ROC-AUC": 0.6691,
+      "F1": 0.2794
+    },
+    {
+      "Модель": "Логистическая регрессия",
+      "PR-AUC": 0.2136,
+      "PR-AUC std": 0.012,
+      "ROC-AUC": 0.6621,
+      "F1": 0.2737
+    },
+    {
+      "Модель": "Решающее дерево",
+      "PR-AUC": 0.202,
+      "PR-AUC std": 0.0066,
+      "ROC-AUC": 0.6492,
+      "F1": 0.2652
+    }
+  ],
+  "best_params": {
+    "model__l2_regularization": 0.0,
+    "model__learning_rate": 0.05,
+    "model__max_leaf_nodes": 31
+  },
+  "cv_pr_auc": 0.23248427727234094,
+  "test_metrics": {
+    "threshold": 0.15006391457858978,
+    "roc_auc": 0.6710878740924948,
+    "pr_auc": 0.2382775107751571,
+    "accuracy": 0.7787597212402788,
+    "balanced_accuracy": 0.6090234078141417,
+    "precision": 0.2220795892169448,
+    "recall": 0.39034296028880866,
+    "f1": 0.2830960562919326
+  }
+}
